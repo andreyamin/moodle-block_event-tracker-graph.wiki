@@ -8,3 +8,8 @@
 2. Run git clone https://github.com/andreyamin/moodle-block_event-tracker-graph.git event_graph_graph
 3. Cd event_graph_graph
 4. git checkout MOODLE_35_STABLE
+# Configuration
+When you add this block to any page it'll show no data. To make it show some data all you need to do is:
+1. Enable at least one data series
+2. Select the event you want to use to calculate the data series
+3. (optional) Fill a custom label for you data series. The default labels looks something like "User logged in \core\user\user_loggedin"
