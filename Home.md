@@ -9,7 +9,12 @@
 3. Cd event_graph_graph
 4. git checkout MOODLE_35_STABLE
 # Configuration
+## Block options
+* Block title - this setting allow you to set a custom block title. The default title is "Event tracker"
+* Show chart data - enable a link at he bottom of the chart to show the source data in a table bellow the chart
+* Smooth lines - change appearance of the lines from straight to curvy lines
+## Data series
 When you add this block to any page it'll show no data. To make it show some data all you need to do is:
 1. Enable at least one data series
 2. Select the event you want to use to calculate the data series
-3. (optional) Fill a custom label for you data series. The default labels looks something like "User logged in \core\event\user_loggedin"
+3. (optional) Fill a custom label for you data series. The default labels looks something like "User logged in \core\event\user_loggedin". You might want to make it simpler like "Logins"
