@@ -17,4 +17,4 @@
 When you add this block to any page it'll show no data. To make it show some data all you need to do is:
 1. Enable at least one data series
 2. Select the event you want to use to calculate the data series
-3. (optional) Fill a custom label for you data series. The default labels looks something like "User logged in \core\event\user_loggedin". You might want to make it simpler like "Logins"
+3. (optional) Set a custom label for you data series. The default labels looks something like "User logged in \core\event\user_loggedin". You might want to make it simpler like "Logins"
