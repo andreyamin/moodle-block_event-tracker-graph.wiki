@@ -18,3 +18,8 @@ When you add this block to any page it'll show no data. To make it show some dat
 1. Enable at least one data series
 2. Select the event you want to use to calculate the data series
 3. (optional) Set a custom label for you data series. The default labels looks something like "User logged in \core\event\user_loggedin". You might want to make it simpler like "Logins"
+# Chart features
+## Showing and hiding data series
+You can show and hide data series by clicking on labels.
+## Showing and hiding chart data
+If the block is configured to show chart data, you can see the source data for all data series by clicking on "Show chart data" bottom left corner of the block.
